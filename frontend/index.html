@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VERIBUY - Product Verification & Analysis</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-container">
+                <img src="logo.png" alt="Veribuy Logo" class="logo-img" onerror="this.onerror=null; this.src='images/logo.png';" />
+                <span class="logo-text">VERIBUY</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#revenue">Revenue</a></li>
+                <li><a href="#impact">Impact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Verify Before You Buy</h1>
+            <p class="hero-subtitle">Get real product insights from actual data. No fake reviews, no misleading claims.</p>
+            <div class="input-section">
+                <input type="text" id="productUrl" placeholder="Paste product URL (Amazon, Flipkart, Myntra, Ajio...)" />
+                <div class="button-group">
+                    <button id="analyzeBtn" class="btn-primary">Analyze</button>
+                    <button id="sampleBtn" class="btn-secondary">Use Sample</button>
+                </div>
+                <div id="statusMessage" class="status-message"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="section">
+        <h2>Key Features</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>Real Data Analysis</h3>
+                <p>Scrapes actual product pages to extract real information - no dummy data.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Fake Review Detection</h3>
+                <p>AI-powered analysis to identify suspicious reviews and patterns.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Price Verification</h3>
+                <p>Detects fake discounts and verifies pricing authenticity.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Spec Verification</h3>
+                <p>Checks for mismatches between claims and actual product specifications.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="section">
+        <h2>How It Works</h2>
+        <div class="steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Paste URL</h3>
+                <p>Copy and paste any product URL from major e-commerce platforms</p>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Analyze</h3>
+                <p>Our system scrapes the page and extracts real product data</p>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Get Report</h3>
+                <p>Receive comprehensive analysis with reality score and insights</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="revenue" class="section">
+        <h2>Revenue Model</h2>
+        <p class="section-description">VERIBUY generates revenue through:</p>
+        <ul class="revenue-list">
+            <li>Affiliate partnerships with e-commerce platforms</li>
+            <li>Premium API access for businesses</li>
+            <li>White-label solutions for retailers</li>
+        </ul>
+    </section>
+
+    <section id="impact" class="section">
+        <h2>Impact & Vision</h2>
+        <p class="section-description">Our mission is to create a transparent e-commerce ecosystem where consumers can make informed decisions based on verified data. We aim to reduce fraud, improve trust, and help users find genuine products.</p>
+    </section>
+
+    <section id="results" class="section results-section" style="display: none;">
+        <h2>Analysis Results</h2>
+        <div class="results-grid">
+            <div class="card" id="priceCard">
+                <h3>Price Reality</h3>
+                <div class="card-content" id="priceContent"></div>
+            </div>
+            <div class="card" id="reviewCard">
+                <h3>Review Analysis</h3>
+                <div class="card-content" id="reviewContent"></div>
+            </div>
+            <div class="card" id="specCard">
+                <h3>Spec Verification</h3>
+                <div class="card-content" id="specContent"></div>
+            </div>
+            <div class="card" id="brandCard">
+                <h3>Brand Trust</h3>
+                <div class="card-content" id="brandContent"></div>
+            </div>
+            <div class="card" id="trendCard">
+                <h3>Trend Analysis</h3>
+                <div class="card-content" id="trendContent"></div>
+            </div>
+            <div class="card" id="realityCard">
+                <h3>Reality Score</h3>
+                <div class="card-content" id="realityContent"></div>
+            </div>
+            <div class="card" id="altCard">
+                <h3>Alternatives</h3>
+                <div class="card-content" id="altContent"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 VERIBUY. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
